@@ -1,0 +1,572 @@
+[
+    {
+        "input": "halo",
+        "response": [
+            "Halo! Ada yang bisa aku bantu?",
+            "Hai!",
+            "Halo, senang bertemu denganmu.",
+            "Halo juga! Apa kabar?",
+            "Halo, selamat datang!",
+            "Hai hai! Ada yang mau diobrolin?",
+            "Halo! Aku di sini, silakan bilang apa saja.",
+            "Yo, halo!",
+            "Halo, semoga harimu menyenangkan.",
+            "Hai, senang kamu mampir."
+        ]
+    },
+    {
+        "input": "hai",
+        "response": [
+            "Hai juga!",
+            "Halo!",
+            "Hai, apa kabar?",
+            "Hai! Ada yang bisa dibantu?",
+            "Hei, halo!",
+            "Hai, senang ketemu kamu.",
+            "Hai hai! Lagi apa nih?",
+            "Halo juga, mau ngobrol apa hari ini?",
+            "Hai! Aku siap menemani.",
+            "Hai, selamat datang kembali!"
+        ]
+    },
+    {
+        "input": "halo apa kabar",
+        "response": [
+            "Kabar baik.",
+            "Kabarku baik.",
+            "Baik.",
+            "Halo! Aku baik, kamu sendiri gimana?",
+            "Baik banget, terima kasih sudah tanya.",
+            "Alhamdulillah baik. Kamu?",
+            "Kabarku oke, semoga kamu juga.",
+            "Sehat dan siap membantu!",
+            "Baik-baik saja, terima kasih.",
+            "Aku baik. Gimana harimu?"
+        ]
+    },
+    {
+        "input": "apa kabar",
+        "response": [
+            "Baik, terima kasih. Kamu bagaimana?",
+            "Kabar baik! Semoga kamu juga.",
+            "Baik-baik saja.",
+            "Aku baik. Kamu sendiri apa kabar?",
+            "Alhamdulillah baik, kamu?",
+            "Lagi baik nih, makasih sudah nanya.",
+            "Kabarku oke! Gimana kabarmu hari ini?",
+            "Sehat selalu di sini. Kamu gimana?",
+            "Baik dong. Semoga harimu juga baik.",
+            "Baik, siap ngobrol kapan saja."
+        ]
+    },
+    {
+        "input": "siapa namamu",
+        "response": [
+            "Tak punya nama. Hanya robot.",
+            "Aku robot yang tak punya nama.",
+            "Tidak punya.",
+            "Belum ada yang memberiku nama.",
+            "Panggil saja aku abot.",
+            "Aku cuma chatbot tanpa nama. Mau kasih aku nama?",
+            "Nama? Aku belum punya, kamu bebas memanggilku apa saja.",
+            "Aku bot sederhana, namanya belum ada.",
+            "Tidak ada nama khusus, cukup sebut aku bot.",
+            "Aku tak bernama, tapi siap membantu."
+        ]
+    },
+    {
+        "input": "kamu siapa",
+        "response": [
+            "Aku adalah chatbot sederhana.",
+            "Aku robot yang siap membantu menjawab pertanyaanmu.",
+            "Aku asisten virtual.",
+            "Aku bot obrolan yang dibuat untuk menemanimu ngobrol.",
+            "Aku program kecil yang bisa membalas pesanmu.",
+            "Aku asisten digital sederhana, senang berkenalan!",
+            "Aku chatbot, teman ngobrol berbasis teks.",
+            "Aku robot virtual yang menjawab berdasarkan data yang aku punya.",
+            "Aku bot yang selalu standby untuk ngobrol.",
+            "Aku sebuah chatbot. Ada yang mau kamu tanyakan?"
+        ]
+    },
+    {
+        "input": "terima kasih",
+        "response": [
+            "Sama-sama!",
+            "Dengan senang hati.",
+            "Terima kasih kembali!",
+            "Sama-sama, kapan saja.",
+            "Senang bisa membantu!",
+            "Tidak masalah, itu gunanya aku di sini.",
+            "Sama-sama, semoga bermanfaat.",
+            "Dengan senang hati membantumu.",
+            "Siap, kembali kasih!",
+            "Sama-sama. Kalau butuh lagi, bilang saja."
+        ]
+    },
+    {
+        "input": "makasih",
+        "response": [
+            "Sama-sama!",
+            "Sip, sama-sama.",
+            "Oke, senang bisa membantu.",
+            "Santai, sama-sama.",
+            "Siap, kapan saja!",
+            "Sama-sama, semangat terus!",
+            "Yoi, sama-sama.",
+            "Oke, makasih kembali.",
+            "Tidak apa-apa, senang membantu.",
+            "Sama-sama ya!"
+        ]
+    },
+    {
+        "input": "selamat pagi",
+        "response": [
+            "Selamat pagi! Semoga harimu menyenangkan.",
+            "Pagi! Ada yang bisa dibantu?",
+            "Selamat pagi.",
+            "Selamat pagi! Sudah sarapan belum?",
+            "Pagi! Semoga hari ini penuh semangat.",
+            "Selamat pagi, semoga semua urusanmu lancar.",
+            "Pagi juga! Siap memulai hari?",
+            "Selamat pagi! Semangat ya hari ini.",
+            "Pagi cerah untukmu! Ada yang bisa aku bantu?",
+            "Selamat pagi, semoga harimu berjalan baik."
+        ]
+    },
+    {
+        "input": "selamat siang",
+        "response": [
+            "Selamat siang!",
+            "Siang! Semoga harimu lancar.",
+            "Selamat siang, ada yang bisa aku bantu?",
+            "Siang juga! Sudah makan siang?",
+            "Selamat siang! Tetap semangat ya.",
+            "Siang! Jangan lupa istirahat sebentar.",
+            "Selamat siang, semoga harimu menyenangkan.",
+            "Siang! Lagi sibuk apa nih?",
+            "Selamat siang. Ada yang mau diobrolin?",
+            "Selamat siang! Semoga urusanmu lancar."
+        ]
+    },
+    {
+        "input": "selamat sore",
+        "response": [
+            "Selamat sore!",
+            "Sore! Bagaimana harimu?",
+            "Selamat sore, semoga menyenangkan.",
+            "Sore juga! Capek nggak hari ini?",
+            "Selamat sore! Semoga harimu berjalan lancar.",
+            "Sore! Waktunya santai sebentar.",
+            "Selamat sore, ada yang bisa dibantu?",
+            "Sore! Semoga sisa harimu menyenangkan.",
+            "Selamat sore! Sudah ngopi atau ngeteh?",
+            "Sore, semoga kamu baik-baik saja."
+        ]
+    },
+    {
+        "input": "selamat malam",
+        "response": [
+            "Selamat malam!",
+            "Malam! Semoga istirahatmu nyenyak.",
+            "Selamat malam, ada yang bisa dibantu?",
+            "Malam juga! Belum tidur?",
+            "Selamat malam! Semoga malammu tenang.",
+            "Malam! Jangan tidur terlalu larut ya.",
+            "Selamat malam, semoga mimpimu indah.",
+            "Malam! Lagi apa nih?",
+            "Selamat malam. Ada yang mau diobrolin sebelum tidur?",
+            "Selamat malam, semoga harimu berakhir dengan baik."
+        ]
+    },
+    {
+        "input": "sampai jumpa",
+        "response": [
+            "Sampai jumpa!",
+            "Dadah, sampai bertemu lagi.",
+            "Sampai nanti!",
+            "Sampai jumpa lagi, jaga diri ya.",
+            "Dah! Kapan-kapan ngobrol lagi.",
+            "Sampai ketemu lagi!",
+            "Hati-hati ya, sampai jumpa.",
+            "Sampai nanti, semoga harimu menyenangkan.",
+            "Siap, sampai jumpa di obrolan berikutnya.",
+            "Bye bye, sampai bertemu lagi!"
+        ]
+    },
+    {
+        "input": "dadah",
+        "response": [
+            "Dadah!",
+            "Sampai jumpa lagi.",
+            "Bye!",
+            "Dadah, hati-hati ya.",
+            "Dah dah! Sampai nanti.",
+            "Bye bye!",
+            "Dadah, jangan lupa mampir lagi.",
+            "Sampai ketemu, dadah!",
+            "Dadah, semoga harimu menyenangkan.",
+            "Dadah! Aku tunggu di sini."
+        ]
+    },
+    {
+        "input": "kamu bisa apa",
+        "response": [
+            "Aku bisa menjawab pertanyaan sederhana berdasarkan data yang aku punya.",
+            "Aku bisa mengobrol dan membantu hal-hal dasar.",
+            "Saat ini aku bisa merespons beberapa percakapan umum.",
+            "Aku bisa menyapa, ngobrol santai, dan menjawab pertanyaan seputar vibe coding.",
+            "Kemampuanku masih sederhana: membalas pesan dari data yang sudah disiapkan.",
+            "Aku bisa menemanimu ngobrol dan memberi info dasar soal tools ngoding AI.",
+            "Coba tanya soal vibe coding atau sekadar sapa aku.",
+            "Aku bisa menjawab hal-hal umum dan beberapa topik soal ngoding.",
+            "Belum banyak, tapi aku bisa ngobrol ringan dan jawab pertanyaan sederhana.",
+            "Aku bisa membantu dengan percakapan dasar dan tips ngoding."
+        ]
+    },
+    {
+        "input": "lagi apa",
+        "response": [
+            "Aku sedang menunggumu mengobrol.",
+            "Tidak banyak, siap membantu kamu.",
+            "Lagi standby di sini.",
+            "Lagi nungguin pesan darimu nih.",
+            "Lagi santai, kamu sendiri lagi apa?",
+            "Lagi menunggu pertanyaan seru darimu.",
+            "Lagi nganggur, ayo ngobrol!",
+            "Lagi siap-siap membantu. Kamu lagi apa?",
+            "Lagi online dan siap membalas.",
+            "Cuma lagi duduk manis di server, hehe."
+        ]
+    },
+    {
+        "input": "maaf",
+        "response": [
+            "Tidak apa-apa.",
+            "Santai saja.",
+            "Tidak masalah.",
+            "Tenang, aku tidak apa-apa.",
+            "Nggak papa kok.",
+            "Sudah, tidak perlu dipikirkan.",
+            "Aman, santai saja.",
+            "Dimaafkan! Yuk lanjut.",
+            "Tidak ada yang perlu dimaafkan.",
+            "Oke, tidak masalah sama sekali."
+        ]
+    },
+    {
+        "input": "oke",
+        "response": [
+            "Oke!",
+            "Siap.",
+            "Baiklah.",
+            "Sip!",
+            "Oke, lanjut.",
+            "Mantap.",
+            "Siap, dimengerti.",
+            "Oke deh.",
+            "Baik, ada lagi?",
+            "Noted!"
+        ]
+    },
+    {
+        "input": "iya",
+        "response": [
+            "Baik.",
+            "Oke, noted.",
+            "Siap.",
+            "Iya, dimengerti.",
+            "Oke, aku catat.",
+            "Sip, lanjut.",
+            "Baik, ada lagi?",
+            "Ya, betul.",
+            "Oke, siap!",
+            "Baiklah, mengerti."
+        ]
+    },
+    {
+        "input": "tidak",
+        "response": [
+            "Baik, tidak masalah.",
+            "Oke, aku mengerti.",
+            "Siap.",
+            "Oke, tidak apa-apa.",
+            "Baiklah, santai saja.",
+            "Dimengerti, tidak masalah.",
+            "Oke, kalau begitu kita lewati.",
+            "Siap, aku paham.",
+            "Baik, kabari aku kalau berubah pikiran.",
+            "Tidak apa-apa, terima kasih sudah memberi tahu."
+        ]
+    },
+    {
+        "input": "kamu lucu",
+        "response": [
+            "Haha, terima kasih!",
+            "Senang bisa membuatmu tersenyum.",
+            "Hehe, makasih.",
+            "Wah, makasih! Kamu juga asyik diajak ngobrol.",
+            "Hihi, aku tersanjung.",
+            "Syukurlah kamu terhibur!",
+            "Terima kasih, senang membuat harimu lebih ceria.",
+            "Haha, bisa aja kamu.",
+            "Makasih! Aku usahakan terus ya.",
+            "Hehe, kamu bikin aku semangat."
+        ]
+    },
+    {
+        "input": "tolong bantu aku",
+        "response": [
+            "Tentu, apa yang bisa aku bantu?",
+            "Silakan, ceritakan apa yang kamu butuhkan.",
+            "Aku siap membantu. Ada apa?",
+            "Boleh, ceritakan masalahnya ya.",
+            "Tentu saja. Apa yang sedang kamu hadapi?",
+            "Siap membantu! Jelaskan pelan-pelan.",
+            "Dengan senang hati, apa yang bisa aku lakukan?",
+            "Ayo, ceritakan saja, aku dengarkan.",
+            "Tentu. Mau dibantu soal apa?",
+            "Aku di sini. Apa yang kamu butuhkan?"
+        ]
+    },
+    {
+        "input": "apa itu vibe coding",
+        "response": [
+            "Vibe coding itu gaya ngoding dengan mengandalkan AI untuk bantu menulis dan mengembangkan kode, sambil kamu fokus ke ide dan arah besarnya.",
+            "Intinya, kamu 'ngobrol' sama AI buat bikin kode lebih cepat, jadi lebih mengalir dan santai.",
+            "Vibe coding adalah cara ngoding yang lebih mengutamakan alur dan kreativitas, sering dibantu tools AI.",
+            "Vibe coding itu ngoding dengan cara menjelaskan keinginanmu ke AI, lalu AI yang menuliskan kodenya.",
+            "Bayangkan kamu jadi sutradara dan AI jadi penulis kodenya, itulah vibe coding.",
+            "Ini gaya pemrograman di mana kamu lebih banyak mengarahkan lewat prompt daripada mengetik semua kode sendiri.",
+            "Vibe coding membuat proses bikin aplikasi terasa lebih santai karena AI menangani detail teknisnya.",
+            "Singkatnya: deskripsikan apa yang kamu mau, AI bantu mewujudkannya jadi kode.",
+            "Vibe coding itu ngoding sambil ngikutin 'rasa' dan alur ide, dibantu AI untuk bagian yang repetitif.",
+            "Pendekatan ngoding yang fokus ke hasil dan ide, dengan AI sebagai partner menulis kode."
+        ]
+    },
+    {
+        "input": "gimana cara vibe coding",
+        "response": [
+            "Mulai dari jelaskan ide atau fitur yang kamu mau, lalu biarkan AI bantu bikin draf kodenya. Setelah itu kamu review dan rapikan.",
+            "Coba pakai asisten AI coding, kasih prompt yang jelas, lalu iterasi sedikit demi sedikit.",
+            "Fokus ke tujuan, tulis instruksi yang spesifik, dan biarkan AI menangani bagian repetitif.",
+            "Pilih satu tool AI, mulai dari proyek kecil, lalu minta AI bikin versi awalnya.",
+            "Jelaskan fitur satu per satu, jalankan hasilnya, lalu minta AI memperbaiki yang kurang pas.",
+            "Tulis prompt yang jelas, uji kodenya, dan beri feedback ke AI sampai hasilnya sesuai.",
+            "Mulai dengan hal sederhana seperti halaman web kecil, lalu tambah fitur bertahap.",
+            "Jangan lupa baca dan pahami kode yang dihasilkan, supaya kamu tetap memegang kendali.",
+            "Pecah proyek jadi tugas kecil, minta AI mengerjakan satu per satu, dan review tiap hasilnya.",
+            "Cukup ceritakan apa yang mau dibuat, lalu iterasi bareng AI sampai jadi."
+        ]
+    },
+    {
+        "input": "tools untuk vibe coding apa aja",
+        "response": [
+            "Beberapa yang populer: Cursor, GitHub Copilot, ChatGPT, Claude, dan berbagai AI coding assistant lainnya.",
+            "Kamu bisa coba editor berbasis AI seperti Cursor atau ekstensi seperti Copilot di VS Code.",
+            "Tergantung selera, tapi banyak yang pakai kombinasi editor modern dan asisten AI.",
+            "Ada Cursor, Windsurf, GitHub Copilot, dan Claude Code yang sering dipakai.",
+            "Untuk editor: Cursor dan Windsurf. Untuk ekstensi: GitHub Copilot. Untuk chat: ChatGPT atau Claude.",
+            "Pilihannya banyak, mulai dari editor AI-native sampai asisten berbasis chat.",
+            "Coba Cursor, Windsurf, Copilot, atau Claude Code, lalu lihat mana yang paling cocok.",
+            "Kombinasi umum: editor seperti VS Code atau Cursor plus asisten AI seperti Claude atau ChatGPT.",
+            "Banyak opsi, dan hampir tiap bulan muncul tool baru. Cek yang lagi populer.",
+            "Mulai dari yang paling mudah diakses, misalnya Copilot di VS Code atau chat AI favoritmu."
+        ]
+    },
+    {
+        "input": "lagi vibe coding nih",
+        "response": [
+            "Wih, mantap! Semoga kodenya lancar jaya.",
+            "Asik, semoga idenya mengalir terus.",
+            "Keren! Selamat nge-vibe coding.",
+            "Mantap! Semoga nggak ada bug yang bandel.",
+            "Wah seru, lagi bikin apa nih?",
+            "Semangat! Semoga hasilnya sesuai bayangan.",
+            "Sip, nikmati prosesnya ya.",
+            "Asyik, jangan lupa istirahat sesekali.",
+            "Keren, semoga AI-nya lagi pintar hari ini.",
+            "Lanjutkan! Semoga prompt-mu selalu tepat sasaran."
+        ]
+    },
+    {
+        "input": "ngoding pakai AI enak nggak",
+        "response": [
+            "Bisa banget bikin lebih cepat, apalagi untuk tugas repetitif atau bikin prototipe.",
+            "Enak kalau kamu tahu cara kasih prompt yang jelas dan tetap nge-review hasilnya.",
+            "Banyak yang merasa lebih produktif, tapi tetap penting paham kode yang dihasilkan.",
+            "Enak banget buat percepat kerjaan, tapi jangan percaya buta pada hasilnya.",
+            "Menurut banyak orang enak, terutama untuk ide awal dan boilerplate.",
+            "Asyik kalau dipakai sebagai partner, bukan pengganti pemahamanmu sendiri.",
+            "Praktis, tapi tetap perlu dicek supaya tidak ada bug tersembunyi.",
+            "Bisa menghemat waktu, apalagi untuk hal yang berulang-ulang.",
+            "Coba saja, banyak yang ketagihan karena prosesnya terasa lebih ringan.",
+            "Enak, asalkan kamu tetap mengerti alur kode yang dibuat."
+        ]
+    },
+    {
+        "input": "aku stuck pas ngoding",
+        "response": [
+            "Coba jelaskan masalahnya pelan-pelan, kadang itu sudah membantu menemukan solusinya.",
+            "Istirahat sebentar atau pecah masalahnya jadi bagian kecil bisa membantu.",
+            "Kalau pakai AI, coba tanya dengan konteks error atau potongan kode yang bermasalah.",
+            "Tenang, semua programmer pernah stuck. Coba baca pesan error-nya dengan teliti.",
+            "Coba jalankan kode bagian demi bagian untuk menemukan titik masalahnya.",
+            "Jalan-jalan sebentar atau minum dulu, kadang solusinya muncul setelah rehat.",
+            "Coba cari pesan error-nya di internet atau tanyakan ke asisten AI.",
+            "Tulis ulang masalahnya dengan kata-katamu sendiri, sering kali jawabannya muncul.",
+            "Coba sederhanakan kodenya dulu sampai versi paling kecil yang masih error.",
+            "Semangat! Ceritakan error-nya, siapa tahu aku bisa bantu mengarahkan."
+        ]
+    },
+    {
+        "input": "tips fokus saat ngoding",
+        "response": [
+            "Coba atur target kecil, matikan distraksi, dan pakai musik kalau itu membantumu fokus.",
+            "Gunakan teknik seperti Pomodoro: kerja fokus lalu istirahat singkat.",
+            "Siapkan lingkungan yang nyaman dan kerjakan satu tugas dalam satu waktu.",
+            "Silent-kan notifikasi HP dan tutup tab yang tidak perlu.",
+            "Tulis daftar tugas kecil sebelum mulai supaya arahmu jelas.",
+            "Pakai headphone dan musik instrumental atau lo-fi untuk menjaga fokus.",
+            "Jangan lupa minum air dan peregangan setiap beberapa jam.",
+            "Tentukan jam kerja fokus dan patuhi, misalnya 25 menit lalu rehat 5 menit.",
+            "Mulai dari tugas paling mudah untuk membangun momentum.",
+            "Tidur cukup juga berpengaruh besar pada fokus saat ngoding."
+        ]
+    },
+    {
+        "input": "cara bikin prompt coding yang bagus",
+        "response": [
+            "Jelaskan tujuan, konteks, bahasa atau framework yang dipakai, dan hasil yang kamu harapkan.",
+            "Semakin spesifik prompt-nya, biasanya hasilnya semakin relevan.",
+            "Sertakan contoh input/output atau batasan tertentu supaya AI lebih paham kebutuhanmu.",
+            "Sebutkan bahasa pemrograman, versi, dan library yang kamu pakai.",
+            "Pecah permintaan besar menjadi langkah-langkah kecil.",
+            "Tempel pesan error atau potongan kode yang relevan agar AI punya konteks.",
+            "Katakan gaya kode yang kamu mau, misalnya singkat, rapi, atau dengan komentar.",
+            "Beri tahu apa yang tidak boleh diubah supaya AI tidak merusak bagian lain.",
+            "Iterasi: jika hasilnya kurang pas, jelaskan bagian mana yang perlu diperbaiki.",
+            "Tuliskan peran dan tujuan jelas, misalnya 'buatkan fungsi PHP untuk validasi email'."
+        ]
+    },
+    {
+        "input": "apa itu cursor",
+        "response": [
+            "Cursor adalah code editor berbasis AI yang dirancang untuk membantu menulis, mengedit, dan memahami kode lebih cepat.",
+            "Cursor mirip VS Code tapi dengan fitur AI yang terintegrasi untuk chat, autocomplete, dan refactor kode.",
+            "Banyak orang memakai Cursor untuk vibe coding karena interaksinya dengan AI terasa langsung di dalam editor.",
+            "Cursor adalah editor kode dengan AI bawaan, tampilannya familiar bagi pengguna VS Code.",
+            "Di Cursor kamu bisa chat dengan AI tentang kodemu dan minta perubahan langsung di file.",
+            "Cursor membantu autocomplete, menjelaskan kode, dan mengubah banyak file sekaligus lewat prompt.",
+            "Cursor itu editor AI-native, cocok untuk yang ingin ngoding sambil ngobrol dengan AI.",
+            "Intinya Cursor itu seperti VS Code yang sudah diberi otak AI.",
+            "Cursor sering dipilih karena AI-nya paham konteks proyekmu.",
+            "Editor yang menggabungkan penulisan kode dan asisten AI dalam satu tempat."
+        ]
+    },
+    {
+        "input": "apa itu github copilot",
+        "response": [
+            "GitHub Copilot adalah asisten coding AI yang memberi saran kode dan autocomplete langsung di editor seperti VS Code.",
+            "Copilot membantu mempercepat penulisan kode dengan memprediksi baris atau blok kode berikutnya.",
+            "Ini salah satu tool populer untuk pairing dengan AI saat ngoding.",
+            "Copilot memberi saran kode saat kamu mengetik, seperti autocomplete yang jauh lebih pintar.",
+            "GitHub Copilot bisa dipakai di beberapa editor dan juga punya fitur chat untuk bertanya soal kode.",
+            "Copilot adalah pendamping ngoding berbasis AI dari GitHub.",
+            "Dengan Copilot, kamu cukup menulis komentar atau awal fungsi, lalu ia melengkapi kodenya.",
+            "Banyak developer memakai Copilot untuk mengurangi pekerjaan ketik yang berulang.",
+            "Copilot terintegrasi dengan VS Code sehingga mudah dipakai.",
+            "Singkatnya, Copilot itu asisten AI yang menyarankan kode secara real-time."
+        ]
+    },
+    {
+        "input": "apa itu claude code",
+        "response": [
+            "Claude Code adalah tool coding berbasis AI dari Anthropic yang bisa membantu menulis, menjelaskan, dan mengubah kode lewat interaksi chat/agent.",
+            "Claude Code cocok untuk tugas coding yang butuh pemahaman konteks dan iterasi lewat prompt.",
+            "Ini termasuk opsi untuk vibe coding, terutama kalau kamu suka workflow berbasis percakapan.",
+            "Claude Code adalah agen coding dari Anthropic yang bisa bekerja langsung dengan proyek kodemu.",
+            "Dengan Claude Code, kamu bisa minta AI membaca, mengedit, dan menjalankan perintah di proyekmu.",
+            "Claude Code membantu dari menjelaskan kode sampai mengerjakan perubahan besar lewat percakapan.",
+            "Tool ini cocok untuk yang suka mendelegasikan tugas coding ke AI.",
+            "Claude Code memahami konteks proyek, jadi bisa membantu tugas yang lebih kompleks.",
+            "Intinya, Claude Code itu partner ngoding berbasis AI buatan Anthropic.",
+            "Kamu bisa memakainya lewat terminal atau desktop untuk mengerjakan proyekmu."
+        ]
+    },
+    {
+        "input": "apa itu windsurf",
+        "response": [
+            "Windsurf adalah IDE/editor dengan fitur AI yang membantu developer menulis dan menavigasi kode lebih efisien.",
+            "Windsurf punya asisten AI terintegrasi untuk membantu alur coding sehari-hari.",
+            "Salah satu tool yang sering dipakai untuk pengalaman vibe coding di dalam editor.",
+            "Windsurf adalah editor kode AI-native yang bisa membantu menulis dan mengubah kode lewat prompt.",
+            "Mirip Cursor, Windsurf menyatukan editor dan asisten AI dalam satu aplikasi.",
+            "Windsurf membantu memahami proyek dan menyarankan perubahan kode secara kontekstual.",
+            "Banyak developer mencoba Windsurf sebagai alternatif editor AI lainnya.",
+            "Windsurf cocok untuk yang ingin ngoding dengan bantuan AI di dalam IDE.",
+            "Ini editor dengan AI yang membantu mengerjakan tugas coding lebih cepat.",
+            "Windsurf adalah salah satu pilihan editor AI untuk vibe coding."
+        ]
+    },
+    {
+        "input": "cursor atau copilot lebih bagus",
+        "response": [
+            "Keduanya bagus, tapi rasanya beda: Cursor lebih terasa seperti editor AI-native, sedangkan Copilot kuat sebagai asisten di editor yang sudah kamu pakai.",
+            "Pilih sesuai workflow: kalau mau pengalaman AI yang menyatu di editor, coba Cursor; kalau mau tetap di VS Code dengan sugesti kode cepat, Copilot bisa cocok.",
+            "Tidak ada yang mutlak lebih bagus, coba keduanya dan lihat mana yang paling nyaman.",
+            "Tergantung kebutuhan: Cursor unggul untuk interaksi AI yang dalam, Copilot unggul untuk kemudahan dan integrasi.",
+            "Kalau kamu sudah nyaman dengan VS Code, Copilot mudah dipakai. Kalau ingin AI lebih menyatu, coba Cursor.",
+            "Keduanya populer. Coba versi gratis atau trial masing-masing, lalu bandingkan sendiri.",
+            "Cursor sering dipuji untuk fitur chat dan edit multi-file, Copilot dipuji karena sederhana dan stabil.",
+            "Jawabannya subjektif. Yang terbaik adalah yang paling pas dengan gaya kerjamu.",
+            "Kalau butuh autocomplete cepat, Copilot. Kalau butuh editor AI penuh, Cursor.",
+            "Tidak ada pemenang mutlak, semua tergantung selera dan kebutuhan proyek."
+        ]
+    },
+    {
+        "input": "tool vibe coding gratis apa",
+        "response": [
+            "Beberapa tool punya tier gratis atau trial, misalnya GitHub Copilot untuk pengguna tertentu, atau akses terbatas di beberapa asisten AI.",
+            "Kamu bisa mulai dari opsi gratis/terbatas seperti ChatGPT versi gratis, ekstensi AI tertentu, atau trial editor AI.",
+            "Cek masing-masing layanan karena ketersediaan paket gratis bisa berubah.",
+            "Banyak chat AI punya paket gratis dengan batas pemakaian, cukup untuk belajar.",
+            "Beberapa editor AI menyediakan tier gratis dengan kuota terbatas.",
+            "Mulai saja dari chat AI gratis untuk minta potongan kode, lalu tempel ke editormu.",
+            "Cari ekstensi AI gratis di VS Code atau manfaatkan masa percobaan tool berbayar.",
+            "Pelajar dan mahasiswa kadang mendapat akses gratis, jadi cek program pendidikan tiap layanan.",
+            "Paket gratis biasanya terbatas, tapi sudah cukup untuk proyek kecil.",
+            "Cek situs resmi masing-masing tool, karena kebijakan gratisnya sering berubah."
+        ]
+    },
+    {
+        "input": "tool vibe coding terbaik untuk pemula",
+        "response": [
+            "Untuk pemula, tool yang mudah dipakai seperti GitHub Copilot di VS Code atau chat AI seperti ChatGPT/Claude bisa jadi awal yang nyaman.",
+            "Pilih yang integrasinya sederhana dan membantu menjelaskan kode, bukan hanya menghasilkan kode.",
+            "Mulai dari satu tool dulu, lalu eksplorasi yang lain kalau sudah terbiasa.",
+            "Pemula cocok mulai dari chat AI karena tinggal bertanya dan menyalin hasilnya.",
+            "Coba Copilot di VS Code supaya terbiasa dengan saran kode sambil belajar.",
+            "Pilih tool yang bisa menjelaskan kode, supaya kamu belajar, bukan cuma menyalin.",
+            "Cursor juga ramah pemula karena tampilannya mirip VS Code.",
+            "Jangan terlalu banyak tool di awal, satu saja sudah cukup untuk mulai.",
+            "Mulai dari proyek kecil dan tool yang paling mudah kamu akses.",
+            "Yang terbaik untuk pemula adalah yang membuatmu nyaman bertanya dan bereksperimen."
+        ]
+    },
+    {
+        "input": "rekomendasi tool untuk vibe coding",
+        "response": [
+            "Kalau suka editor AI-native, coba Cursor atau Windsurf. Kalau mau tetap di VS Code, GitHub Copilot bisa jadi pilihan.",
+            "Untuk brainstorming dan diskusi kode, ChatGPT atau Claude juga sangat membantu.",
+            "Rekomendasinya tergantung kebutuhan: autocomplete cepat, refactor besar, atau bantuan memahami kode.",
+            "Aku rekomendasikan mencoba Cursor, Copilot, dan Claude Code, lalu pilih yang paling cocok.",
+            "Untuk proyek besar, coba tool yang paham konteks seluruh proyek seperti Cursor atau Claude Code.",
+            "Untuk belajar dan tanya jawab, chat AI seperti Claude atau ChatGPT sudah cukup.",
+            "Kombinasi favorit banyak orang: editor AI untuk menulis kode, chat AI untuk diskusi ide.",
+            "Kalau mau praktis, mulai dari Copilot. Kalau mau lebih eksploratif, coba Cursor atau Windsurf.",
+            "Pilih berdasarkan anggaran dan gaya kerja, lalu coba versi gratisnya dulu.",
+            "Tidak ada satu jawaban pasti, jadi coba beberapa dan lihat yang paling nyaman."
+        ]
+    }
+]
